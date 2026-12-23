@@ -35,3 +35,20 @@ The project uses the provided `practice-data.csv` file.
 - This is a practice project.
 - The Book Now button displays a demo confirmation message.
 - No real booking or payment is performed.
+
+## Assumptions
+- All provided service records are practice data.
+- Service duration must be greater than zero.
+- Service price must be zero or greater.
+- Booking is only a demo feature.
+
+## Validation
+Three test cases were performed:
+1. Normal input
+2. Missing input
+3. Invalid service duration
+
+Test results and evidence are available in the validation folder and screenshots folder.
+
+## Data Source
+The project uses the supplied practice-data.csv file.
