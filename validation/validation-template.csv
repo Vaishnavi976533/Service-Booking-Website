@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,,,,
+T01,Normal input,All 24 services should display,24 services displayed,PASS,screenshots/T01-normal.png
+T02,Missing or empty input,,,,
+T02,Missing or empty input,Error message should display,Unable to load services. Please check the CSV file.,PASS,screenshots/T02-missing.png
+T03,Constraint violation,,,,
+T03,Constraint violation,Invalid service should be excluded,Service with negative duration was excluded,PASS,screenshots/T03-invalid.png
