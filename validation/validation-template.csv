@@ -5,3 +5,6 @@ T02,Missing or empty input,,,,
 T02,Missing or empty input,Error message should display,Unable to load services. Please check the CSV file.,PASS,screenshots/T02-missing.png
 T03,Constraint violation,,,,
 T03,Constraint violation,Invalid service should be excluded,Service with negative duration was excluded,PASS,screenshots/T03-invalid.png
+T04,Empty name,Please enter your name.,Please enter your name.,PASS,screenshots/T04-empty-name.png
+T05,Invalid phone number,Please enter a valid 10-digit phone number.,Please enter a valid 10-digit phone number.,PASS,screenshots/T05-invalid-phone.png
+T06,Valid booking,Booking success message,Booking successful! Service: Sample B,PASS,screenshots/T06-valid-booking.png
