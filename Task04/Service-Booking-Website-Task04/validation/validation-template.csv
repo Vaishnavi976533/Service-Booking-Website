@@ -1,0 +1,14 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,,,,
+T01,Normal input,All 24 services should display,24 services displayed,PASS,screenshots/T01-normal.png
+T02,Missing or empty input,,,,
+T02,Missing or empty input,Error message should display,Unable to load services. Please check the CSV file.,PASS,screenshots/T02-missing.png
+T03,Constraint violation,,,,
+T03,Constraint violation,Invalid service should be excluded,Service with negative duration was excluded,PASS,screenshots/T03-invalid.png
+T04,Empty name,Please enter your name.,Please enter your name.,PASS,screenshots/T04-empty-name.png
+T09,Invalid phone number,Please enter a valid 10-digit phone number.,Please enter a valid 10-digit phone number.,PASS,screenshots/T09-invalid-phone-api.png
+T06,Valid booking,Booking success message,Booking successful! Service: Sample B,PASS,screenshots/T06-valid-booking.png
+T07,Valid booking API,Booking should be saved through API,Two booking records displayed in /bookings,PASS,screenshots/T07-booking-api.png
+T08,Empty name,Please enter your name.,Please enter your name.,PASS,screenshots/T08-empty-name-api.png
+T09,Invalid phone number,Please enter a valid 10-digit phone number.,,, 
+T10,API unavailable,Unable to load services. Please try again.,Unable to load services. Please try again.,PASS,screenshots/T10-api-error.png

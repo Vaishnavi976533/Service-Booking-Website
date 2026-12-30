@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Booking Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Service Booking</h1>
+        <p>Book your service easily</p>
+    </header>
+
+    <main>
+        <section class="services">
+            <h2>Our Services</h2>
+
+            <div id="service-list">
+                Loading services...
+            </div>
+        </section>
+                <section class="booking">
+            <h2>Book Your Service</h2>
+
+            <form id="booking-form">
+
+                <label for="customer-name">Your Name:</label>
+                <input type="text" id="customer-name" placeholder="Enter your name">
+
+                <label for="customer-phone">Phone Number:</label>
+                <input type="tel" id="customer-phone" placeholder="Enter phone number">
+
+                <label for="service">Select Service:</label>
+                <select id="service">
+                    <option value="">Select a service</option>
+                </select>
+
+                <label for="booking-date">Booking Date:</label>
+                <input type="date" id="booking-date">
+
+                <label for="booking-slot">Available Slot:</label>
+                <select id="booking-slot">
+                    <option value="">Select a slot</option>
+                </select>
+
+                <button type="submit">Submit Booking</button>
+
+                <div id="form-message" role="alert"></div>
+
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

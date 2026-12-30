@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T11,Mobile View,Website should fit mobile screen,Website displayed correctly on iPhone 16 Pro Max,PASS,screenshots/T11-mobile-view.png
+T12,Keyboard Navigation,User should navigate using Tab and Enter keys,Tab navigation and Enter key worked correctly,PASS,screenshots/T12-keyboard-navigation.png
+T13,Failed API Request,Error message should display when API is unavailable,Unable to load services. Please try again.,PASS,screenshots/T13-failed-request.png
